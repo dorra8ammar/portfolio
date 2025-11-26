@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Jemaa Dorra</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    h2 {
+      font-size: 32px;
+      color: #1f3c88;
+      margin-bottom: 20px;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: #1f3c88;
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      border-radius: 2px;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 15px 30px;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav a {
+      font-weight: 600;
+      margin-left: 20px;
+      color: #1f3c88;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #162a6b;
+    }
+
+    header {
+      padding: 120px 20px 80px;
+      text-align: center;
+      background: linear-gradient(135deg, #1f3c88, #2c3e50);
+      color: white;
+    }
+    header h1 {
+      font-size: 50px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 20px;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      transition: 0.3s;
+      transform: translateY(0);
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+    }
+
+    .card h3 {
+      font-size: 20px;
+      color: #1f3c88;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+    .contact a {
+      margin: 0 12px;
+      font-weight: 600;
+      color: #1f3c88;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div style="font-weight:700; font-size:20px; color:#1f3c88;">Jemaa Dorra</div>
+    <div>
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Jemaa Dorra</h1>
+    <p>Développeur Web Full-Stack & Passionné d’Intelligence Artificielle</p>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>À propos</h2>
+    <p>
+      Je suis développeur web passionné, spécialisé dans les technologies modernes comme 
+      <strong>React</strong> et <strong>Spring Boot</strong>.
+      <br><br>
+      Passionné par l’<strong>Intelligence Artificielle</strong> et le <strong>Machine Learning</strong>,
+      j’aime créer des modèles capables d’apprendre à partir de données
+      (KNN, Random Forest, K-Means...).
+      <br><br>
+      Je manipule régulièrement les bibliothèques <strong>Pandas</strong> et 
+      <strong>NumPy</strong> pour analyser et transformer les datasets.
+    </p>
+  </section>
+
+  <!-- COMPETENCES -->
+  <section id="skills">
+    <h2>Compétences</h2>
+
+    <div class="grid">
+      <div class="card">Frontend : HTML, CSS, JavaScript, React</div>
+      <div class="card">Backend : Java Spring Boot, Node.js</div>
+      <div class="card">Bases de données : MySQL, MongoDB</div>
+      <div class="card">Python : Pandas, NumPy</div>
+      <div class="card">Outils : Git, GitHub</div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projects">
+    <h2>Projets</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Agence de voyage</h3>
+        <p>Web App avec login, inscription, contact, réservation.</p>
+        <p><strong>Technos :</strong> HTML, CSS, JavaScript</p>
+      </div>
+
+      <div class="card">
+        <h3>Task Manager</h3>
+        <p>Application responsive : création, modification, suppression et filtrage des tâches..</p>
+        <p><strong>Technos :</strong> React</p>
+      </div>
+
+      <div class="card">
+        <h3>Covoiturage App</h3>
+        <p>Gestion d’annonces, profils, rôles utilisateur.</p>
+        <p><strong>Technos :</strong> Java Spring Boot</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>📧 Email : <a href="mailto:ammar.dorra8@gmail.com">ammar.dorra8@gmail.com</a></p>
+  <p>
+    <a href="https://www.linkedin.com/in/jemaa-dorra-392a4635b/" target="_blank">LinkedIn</a> |
+    <a href="https://github.com/dorra8ammar" target="_blank">GitHub</a>
+
+  </p>
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 - Portfolio Professionnel de Jemaa Dorra
+  </footer>
+
+</body>
+</html>
